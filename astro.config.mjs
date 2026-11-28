@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://silviamabellegutierrezelizondo-byte.github.io',
+  site: 'https://silviamabellgutierrezelizondo-byte.github.io',
   base: '/SALVANDO-VIDAS-NONI',
 });

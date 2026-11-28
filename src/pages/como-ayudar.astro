@@ -1,0 +1,40 @@
+---
+import Layout from '../layouts/Layout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const faqs = [
+  ['¿Cuáles son las formas de donar?', 'Puedes donar en efectivo, por transferencia o en especie.'],
+  ['¿A dónde van los fondos?', 'Los fondos se destinan a apoyar el tratamiento de pacientes con insuficiencia renal en Monterrey.'],
+  ['¿Puedo hacer donaciones mensuales?', 'Sí, contáctanos y te ayudamos a configurar una donación recurrente.'],
+  ['¿Cómo puedo ser voluntario?', 'Escríbenos desde la página de contacto y te compartiremos las formas de participar.'],
+  ['¿Recibo un recibo deducible de impuestos?', 'Escríbenos para conocer las opciones de comprobante disponibles.'],
+  ['¿Cuál es el impacto de mi donación?', 'Cada donación ayuda a conectar a un paciente con su tratamiento.'],
+];
+---
+<Layout title="Cómo ayudar">
+  <section class="wrap">
+    <h1>Tu donación salva vidas</h1>
+    <div class="grid">
+      <div class="card"><h3>Efectivo</h3><p>Entrega tu donación directamente a nuestro equipo.</p></div>
+      <div class="card"><h3>Transferencia</h3><p>Solicita nuestros datos bancarios por contacto.</p></div>
+      <div class="card"><h3>En especie</h3><p>Medicamentos, insumos y artículos que un paciente necesite.</p></div>
+    </div>
+  </section>
+  <section class="wrap banner">
+    <h2>Dona ahora y marca la diferencia</h2>
+    <a class="btn primary" href={`${base}/contacto`}>Contáctanos</a>
+  </section>
+  <section class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <div class="grid faq">
+      {faqs.map(([q, a]) => (
+        <details class="card"><summary>{q}</summary><p>{a}</p></details>
+      ))}
+    </div>
+  </section>
+</Layout>
+<style>
+  .banner { background:var(--sky); border-radius:20px; text-align:center; padding:2.5rem 1.25rem; }
+  .banner .btn { background:#fff; border-color:#fff; }
+  summary { cursor:pointer; font-weight:600; }
+  .faq { grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); }
+</style>

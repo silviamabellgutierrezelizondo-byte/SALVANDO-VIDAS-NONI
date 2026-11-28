@@ -1,0 +1,42 @@
+---
+import Layout from '../layouts/Layout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Layout title="Inicio">
+  <section class="wrap hero">
+    <div>
+      <h1>Salvamos vidas conectando pacientes a tratamiento</h1>
+      <p>Apoyamos a personas con insuficiencia renal crónica en Monterrey para que no enfrenten solas su tratamiento.</p>
+      <p><a class="btn primary" href={`${base}/como-ayudar`}>Donar ahora</a> <a class="btn" href={`${base}/quienes-somos`}>Conoce nuestra historia</a></p>
+    </div>
+    <svg viewBox="0 0 200 180" role="img" aria-label="Mujer con lentes dentro de un corazón" class="art">
+      <path d="M100 170S10 110 10 55a45 45 0 0 1 90-12 45 45 0 0 1 90 12c0 55-90 115-90 115z" fill="#5CC3E8"/>
+      <circle cx="100" cy="70" r="26" fill="#fff"/>
+      <path d="M62 135c0-26 17-38 38-38s38 12 38 38z" fill="#fff"/>
+      <path d="M74 58c4-22 48-22 52 0-12-8-40-8-52 0z" fill="#111"/>
+      <circle cx="90" cy="72" r="8" fill="none" stroke="#111" stroke-width="2.5"/>
+      <circle cx="110" cy="72" r="8" fill="none" stroke="#111" stroke-width="2.5"/>
+      <path d="M98 72h4" stroke="#111" stroke-width="2.5"/>
+      <path d="M92 88q8 6 16 0" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+  </section>
+  <section class="wrap">
+    <h2>Nació del dolor, crece con tu ayuda</h2>
+    <p>Esta fundación nació del amor por tía Noni y del deseo de que ningún paciente renal en Monterrey se quede sin tratamiento. Hoy crece gracias a personas como tú.</p>
+  </section>
+  <section class="wrap">
+    <h2>La insuficiencia renal crónica y nuestro trabajo en Monterrey</h2>
+    <div class="grid">
+      <div class="card"><p class="stat">1 de 10</p><p>personas vive con alguna forma de enfermedad renal.</p></div>
+      <div class="card"><p class="stat">6 años</p><p>de lucha que inspiraron esta fundación.</p></div>
+      <div class="card"><p class="stat">1 equipo</p><p>comprometido con los pacientes.</p></div>
+      <div class="card"><p class="stat">100%</p><p>de nuestro esfuerzo es para ayudar.</p></div>
+    </div>
+  </section>
+</Layout>
+<style>
+  .hero { display:grid; gap:2rem; align-items:center; grid-template-columns:1.2fr 1fr; }
+  h1 { font-size:clamp(2rem,5vw,3.2rem); }
+  .art { width:100%; max-width:380px; justify-self:center; }
+  @media (max-width:760px) { .hero { grid-template-columns:1fr; } }
+</style>
