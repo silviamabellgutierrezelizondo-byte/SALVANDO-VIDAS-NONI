@@ -158,8 +158,8 @@ export function aboutPage() {
         <div class="about-story__content" data-reveal>
           <p class="eyebrow">La historia de tía Noni</p>
           <h2>Le dieron seis meses.<br /><em>Ella eligió luchar seis años.</em></h2>
-          <p>Mi tía Noni recibió un pronóstico que parecía una sentencia. En lugar de rendirse, decidió pelear cada día con una fuerza que contagió a toda la familia. Encontró maneras de seguir adelante, de informarse y de cuidar su vida con dignidad.</p>
-          <p>Esos seis años nos enseñaron que el tratamiento importa, pero también importa no estar solo. Por eso creamos Salvando Vidas Noni: para acercar apoyo, orientación y recursos a las personas con insuficiencia renal crónica en Monterrey.</p>
+          <p>Salvando Vidas Noni nació en honor a nuestra querida tía Noni, quien luchó durante seis años contra la insuficiencia renal crónica. A pesar de recibir un pronóstico de tan solo seis meses de vida, nunca se rindió y, con el acompañamiento de médicos profesionales, logró prolongar su vida y compartir más tiempo con su familia.</p>
+          <p>Durante esta difícil experiencia, gracias a Dios, nuestra familia contó con los recursos necesarios para hacer frente a la enfermedad. En el camino también formamos amistades inolvidables, pero lamentablemente muchas de esas familias no contaban con los medios económicos para continuar los tratamientos de sus seres queridos. Fuimos testigos de cómo, poco a poco, sus vidas se apagaban ante la falta de recursos. Esta realidad nos impulsó a crear una fundación con un propósito: que ninguna persona pierda la oportunidad de seguir viviendo por falta de recursos económicos o acceso a tratamiento médico. Hoy, desde Monterrey, queremos convertir la historia de tía Noni en esperanza y apoyo para quienes más lo necesitan.</p>
           <blockquote>“La esperanza también necesita una red que la sostenga.”</blockquote>
         </div>
       </section>

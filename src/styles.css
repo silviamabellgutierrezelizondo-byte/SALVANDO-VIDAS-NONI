@@ -147,7 +147,7 @@ h1 em, h2 em { color: var(--sky-deep); font-style: normal; }
 .rail-note { max-width: 190px; color: var(--muted); font-size: 13px; }
 .about-story__content { max-width: 800px; }
 .about-story__content h2 { margin-bottom: 31px; }
-.about-story__content > p:not(.eyebrow) { color: var(--ink-soft); font-size: 18px; line-height: 1.72; }
+.about-story__content > p:not(.eyebrow) { color: var(--ink-soft); font-size: 18px; line-height: 1.72; text-align: justify; }
 .about-story blockquote { margin: 37px 0 0; padding: 22px 0 2px 24px; border-left: 2px solid var(--sky); color: var(--deep); font-family: var(--serif); font-size: 25px; font-style: italic; line-height: 1.35; }
 .principles { padding-top: 125px; padding-bottom: 132px; }
 .principles__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 62px; }
