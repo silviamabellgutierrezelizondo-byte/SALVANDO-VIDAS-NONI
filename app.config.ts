@@ -1,3 +1,6 @@
-export default {
-  logoUrl: "https://files.manuscdn.com/user_upload_by_module/session_file/310519664092389851/gtSLQEFNVyMRAczr.svg"
-};
+import { defineConfig } from 'astro/config';
+
+export default defineConfig({
+  site: 'https://silviamabellegutierrezelizondo-byte.github.io',
+  base: '/SALVANDO-VIDAS-NONI',
+});
