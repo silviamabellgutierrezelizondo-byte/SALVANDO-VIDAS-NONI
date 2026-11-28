@@ -1,17 +1,5 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { aboutPage } from '../lib/site.js';
 ---
-<Layout title="Quiénes somos">
-  <section class="wrap">
-    <h1>El inicio de todo...</h1>
-    <p>Todo comenzó con tía Noni. Los médicos le dieron seis meses de vida, pero ella venció ese pronóstico y luchó durante seis años. Su fortaleza inspiró a su familia a ayudar a otros pacientes con insuficiencia renal en Monterrey.</p>
-  </section>
-  <section class="wrap">
-    <h2>Logros que salvan vidas</h2>
-    <div class="grid">
-      <div class="card"><p class="stat">6 años</p><p>de inspiración</p></div>
-      <div class="card"><p class="stat">1</p><p>propósito claro</p></div>
-      <div class="card"><p class="stat">100%</p><p>dedicación local</p></div>
-    </div>
-  </section>
-</Layout>
+<Layout title="Quiénes somos · Salvando Vidas Noni" content={aboutPage()} />
