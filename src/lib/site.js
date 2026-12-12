@@ -125,7 +125,10 @@ export function homePage() {
       <section class="impact section-shell">
         <div class="impact__top">
           ${sectionIntro('Nuestro trabajo en Monterrey', 'La insuficiencia renal crónica y nuestro trabajo en Monterrey', 'Cada día, más personas en Nuevo León enfrentan la insuficiencia renal crónica sin acceso a tratamiento debido a la falta de apoyo por parte del gobierno y la falta de recursos. Salvando Vidas Noni trabaja para cambiar eso, estamos contigo.')}
-          <div class="impact__badge" data-reveal><span>${icon('heart', 22)}</span><strong>ESTAMOS CONTIGO</strong><small>SALVANDO VIDAS NONI</small></div>
+          <figure class="section-photo section-photo--tall" data-reveal>
+            <img src="/images/inicio-trabajo-monterrey.jpg" width="640" height="960" loading="lazy" alt="Una enfermera sostiene con cariño la mano de una paciente" />
+            <div class="impact__badge"><span>${icon('heart', 22)}</span><strong>ESTAMOS CONTIGO</strong><small>SALVANDO VIDAS NONI</small></div>
+          </figure>
         </div>
         ${metrics([
           { value: '1 de 10', label: 'Personas podrían vivir con enfermedad renal sin saberlo, por eso queremos acercar apoyo a quienes más lo necesitan.' },
@@ -165,7 +168,12 @@ export function aboutPage() {
       </section>
 
       <section class="principles section-shell">
+        <div class="section-head">
         ${sectionIntro('Lo que nos mueve', 'Cuidar también es organizarse.', 'Trabajamos con cercanía, transparencia y la certeza de que cada paciente merece opciones reales.')}
+          <figure class="section-photo section-photo--tall" data-reveal>
+            <img src="/images/quienes-somos-organizarse.jpg" width="640" height="960" loading="lazy" alt="Manos de un profesional de salud sosteniendo la mano de una paciente en un hospital" />
+          </figure>
+        </div>
         <div class="principles__grid" data-reveal>
           <article class="principle-card"><span class="principle-card__index">01</span><div class="principle-card__icon">${icon('heart', 24)}</div><h3>Primero la persona</h3><p>Escuchamos la historia completa, no solo el diagnóstico.</p></article>
           <article class="principle-card"><span class="principle-card__index">02</span><div class="principle-card__icon">${icon('hand', 24)}</div><h3>Ayuda que llega</h3><p>Convertimos cada recurso en acompañamiento concreto y oportuno.</p></article>
@@ -198,7 +206,12 @@ export function helpPage() {
     <main>
       ${pageHero('Cómo ayudar', 'Tu donación salva vidas', 'Hay muchas maneras de convertir tu solidaridad en tratamiento, compañía y nuevas oportunidades para una familia.')}
       <section class="donation-options section-shell section-shell--white">
-        ${sectionIntro('Elige tu manera de sumar', 'Tu ayuda puede tomar muchas formas.', 'Lo importante es que llegue con intención. Nosotros nos encargamos de convertirla en apoyo cercano para quienes lo necesitan.')}
+        <div class="section-head">
+          ${sectionIntro('Elige tu manera de sumar', 'Tu ayuda puede tomar muchas formas.', 'Lo importante es que llegue con intención. Nosotros nos encargamos de convertirla en apoyo cercano para quienes lo necesitan.')}
+          <figure class="section-photo section-photo--wide" data-reveal>
+            <img src="/images/como-ayudar-donacion.jpg" width="1200" height="896" loading="lazy" alt="Pacientes recibiendo tratamiento de hemodiálisis en un hospital" />
+          </figure>
+        </div>
         <div class="donation-grid" data-reveal>
           <article class="donation-card donation-card--accent"><div class="donation-card__top"><span class="donation-card__icon">${icon('heart', 26)}</span><span class="donation-card__number">01</span></div><h3>Efectivo</h3><p>Una aportación directa para responder a las necesidades más urgentes.</p><a href="/contacto">Quiero donar ${icon('arrow', 16)}</a></article>
           <article class="donation-card"><div class="donation-card__top"><span class="donation-card__icon">${icon('bank', 26)}</span><span class="donation-card__number">02</span></div><h3>Transferencia</h3><p>Programa tu apoyo desde tu banco y ayúdanos a sostener el acompañamiento.</p><a href="/contacto">Pedir datos bancarios ${icon('arrow', 16)}</a></article>

@@ -9,7 +9,7 @@ if (base && path.startsWith(base)) path = path.slice(base.length);
 path = path || '/';
 
 // Los enlaces internos del diseño original son absolutos ("/contacto"); aquí se les antepone la ruta base del sitio.
-const withBase = (html) => html.replaceAll('href="/', `href="${base}/`);
+const withBase = (html) => html.replaceAll('href="/', `href="${base}/`).replaceAll('src="/', `src="${base}/`);
 const html = withBase(`${header(path)}${content}${footer()}`);
 ---
 <!doctype html>

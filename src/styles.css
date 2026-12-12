@@ -115,7 +115,7 @@ h1 em, h2 em { color: var(--sky-deep); font-style: normal; }
 .signature-line { width: 42px; height: 1px; background: var(--sky-deep); }
 
 .impact { padding-top: 126px; padding-bottom: 136px; }
-.impact__top { display: flex; align-items: flex-end; justify-content: space-between; gap: 42px; }
+.impact__top { display: flex; align-items: center; justify-content: space-between; gap: 42px; }
 .impact__top .section-intro { max-width: 850px; }
 .impact__top h2 { max-width: 780px; }
 .impact__top .section-copy { text-align: justify; }
@@ -332,3 +332,21 @@ h1 em, h2 em { color: var(--sky-deep); font-style: normal; }
   .footer-main { grid-template-columns: 1fr; }
   .footer-nav, .footer-contact { grid-column: auto; }
 }
+
+/* Fotografías de sección */
+.section-head { display: grid; grid-template-columns: 1.25fr .75fr; align-items: center; gap: clamp(36px, 7vw, 100px); }
+.section-photo { position: relative; margin: 0; overflow: hidden; background: var(--blue-pale); box-shadow: var(--shadow); }
+.section-photo img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .8s ease; }
+.section-photo:hover img { transform: scale(1.04); }
+.section-photo--tall { width: min(100%, 380px); aspect-ratio: 4 / 5; justify-self: end; border-radius: 190px 190px 22px 22px; }
+.section-photo--wide { aspect-ratio: 4 / 3; border-radius: 22px; }
+.impact__top .section-photo { flex-shrink: 0; }
+.section-photo .impact__badge { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); min-width: 150px; border: 0; border-radius: 16px; background: rgba(255,255,255,.92); backdrop-filter: blur(6px); }
+@media (max-width: 980px) { .section-head { grid-template-columns: 1fr .8fr; } }
+@media (max-width: 760px) {
+  .section-head { grid-template-columns: 1fr; gap: 34px; }
+  .section-photo--tall { justify-self: center; width: min(100%, 340px); }
+  .impact__top .section-photo { margin-top: 34px; margin-inline: auto; }
+  .section-photo .impact__badge { width: auto; margin-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .section-photo img { transition: none; } .section-photo:hover img { transform: none; } }
